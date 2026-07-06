@@ -49,8 +49,6 @@ ToDo-App/
 ├── style.css
 ├── script.js
 ├── README.md
-│
-└── images/
 ```
 
 ---
